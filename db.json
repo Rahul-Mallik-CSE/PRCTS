@@ -1,0 +1,5 @@
+{
+  "posts": [
+    { "id": 1, "title": "First Post", "content": "This is my first post" }
+  ]
+}
